@@ -41,6 +41,14 @@ airthematic operators (+,-,*,=,%**)
 relational operators(==,!=,>,<,>=,<=)
 Assignment operators(=,+=,-=,/=,%=,**=)
 logical operators( not, and, or)
+not operator give value opposite to operand. it works in single operand.
+
+# type casting and type conversion
+ 1. type casting helps to convert similar kind of data type to another data type. like we can convert integer number into "2" into float using a = float ("2"). this will change this string 2 into float number.
+  # input in python 
+  1. input helps to get value from a users, while program is running then it will ask for users or programmer to enter certain things.
+ #strings
+
 
 
 

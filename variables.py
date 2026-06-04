@@ -20,3 +20,21 @@ c=20
 sum= b+c
 print("the sum of b and c is:",sum)
 
+# logical operators
+val1= False
+val2= True
+print ("AND operator:", val1 and val2)
+print ("OR operator:", val1 or val2)
+print ("NOT operator:", not val1)
+
+# input in python
+name= input("enter your name:")
+age= input("enter your age:")
+print("your age is :", age)
+print("the type of age is:", type(age))
+a= age
+print("the type of age is:", type(age))
+year= int(input("enter the year you were born:"))
+print("the type of year is:", type(year))
+#in python, input is always taken as string and even if we print type of any input value, thenn it returns string type. so if we want to convert to integer, we need to use int() function.
+
